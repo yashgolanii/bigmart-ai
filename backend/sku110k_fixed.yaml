@@ -1,0 +1,12 @@
+data_yaml = """path: /content/datasets/SKU-110K
+
+train: train.txt
+val: val.txt
+test: test.txt
+
+names:
+  0: object
+"""
+
+with open("sku110k_fixed.yaml", "w") as f:
+    f.write(data_yaml)

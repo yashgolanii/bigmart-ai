@@ -1,0 +1,10 @@
+# Big Mart AI Backend
+
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+uploads/
+*.egg-info/
+dist/
+build/
